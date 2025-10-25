@@ -1,0 +1,44 @@
+go
+use bakkal
+go
+create table urun(
+urun_id int primary key,
+urun_adi varchar,
+alis_tarihi datetime,
+satis_tarihi datetime,
+alinan_urun varchar,
+satilan_urun varchar,
+
+)
+create table satislar(
+urun_id int,
+satis_tarihi datetime,
+satilan_urun varchar,
+satilan_yer varchar,
+)
+create table toptancilar(
+urun_id int ,
+urun_adi varchar,
+alis_tarihi datetime,
+satis_tarihi datetime,)
+
+
+create table veresiye(
+urun_id int,
+urun_adi varchar,
+musteri_id int,
+musteri_no int,
+)
+
+use bakkal;
+go
+insert into toptancilar (urun_id,urun_adi) values (1,'k')
+
+select* from toptancilar
+
+
+update satislar 
+set urun_id=1
+where urun_id=4;
+
+delete from toptancilar where urun_id=1
